@@ -1,18 +1,18 @@
 {
   "channel": "老郭的数字生活",
-  "lastUpdated": "2026-11-16T07:58:16Z",
+  "lastUpdated": "2026-11-23T09:03:19Z",
   "source": "index.html 内置基准数据 + 可选公开 RSS",
   "rssSampleTitles": [
-    "How to make almost anything",
-    "Debian Becomes Unresponsive after 6.1.0-55 Kernel Update",
-    "Stop Filming in Log",
-    "Qwen4-Max",
-    "Universal XSS in uBlock Origin from website-driven element picker",
-    "Coles hit by a cybersecurity incident",
-    "Tor Project Issues Rapid-Response DoS-Defense Fix Amid Sustained DDoS Attack",
-    "Skydio's asymmetrical F10 Lightrunner solves a problem with fixed-wing drones",
-    "What's Next for Nvidia?",
-    "Mini.nvim Is Now on Tangled"
+    "CollectWise (YC F24) Is Hiring",
+    "Yes, 17M lines of Lean is a lot",
+    "A Partial Evaluator for C",
+    "XNU Linux: Full OS X GUI Userspace on Linux",
+    "The New Docker: Built to Run on Trust",
+    "Treemap of the Riemann Hypothesis Lean Proof",
+    "Free alternative TV network built from the Internet Archive's forgotten videos",
+    "What we learned operating auth for 1k APIs",
+    "0rwx – A simple model of AI usage, inspired by Unix permissions",
+    "Progress map for the Lean formalization of Alessandro Masullo's manuscript"
   ],
   "topics": [
     {
