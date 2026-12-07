@@ -1,18 +1,18 @@
 {
   "channel": "老郭的数字生活",
-  "lastUpdated": "2026-11-30T09:51:27Z",
+  "lastUpdated": "2026-12-07T09:49:38Z",
   "source": "index.html 内置基准数据 + 可选公开 RSS",
   "rssSampleTitles": [
-    "AWS Launches Quick Docs, Sheets and Slides",
-    "Emulator for Symbolics XL-1200 Lisp machine",
-    "Sudoku's Hidden Rule",
-    "Lessons from Charlie Munger's Harvard School Commencement Speech",
-    "Looped Models are Fast Multi-Token Predictors",
-    "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-    "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-    "Claude and I found a dwarf planet candidate",
-    "Cyanobacterium can adapt to simulated Martian conditions",
-    "Self-hosted software development factory"
+    "Quantifying the Mathocalypse",
+    "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+    "FreeCAD 26.3 released, moving to three releases a year",
+    "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+    "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+    "The Proof in the Code",
+    "Anonymous Lean proof of resolution of singularities",
+    "\"ARR\" Stands for \"Fraud\"",
+    "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+    "Claude now burns your own tokens preparing bug reports for Anthropic"
   ],
   "topics": [
     {
