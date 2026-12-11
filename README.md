@@ -2,6 +2,8 @@
 
 这是一个可直接部署到 GitHub Pages 的静态看板。页面打开时会优先读取仓库根目录的 `topics.json`，没有该文件或数据不可用时，会自动使用 `index.html` 内置的 30 条基准选题。
 
+[![Built with AppJet](https://appjet.ai/assets/brand/built-with-appjet.svg)](https://appjet.ai)
+
 ## 第一次部署
 
 1. 在 GitHub 新建一个空仓库，例如 `laoguo-topic-radar`。
