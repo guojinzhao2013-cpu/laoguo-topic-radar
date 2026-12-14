@@ -1,18 +1,18 @@
 {
   "channel": "老郭的数字生活",
-  "lastUpdated": "2026-12-07T09:49:38Z",
+  "lastUpdated": "2026-12-14T15:38:10Z",
   "source": "index.html 内置基准数据 + 可选公开 RSS",
   "rssSampleTitles": [
-    "Quantifying the Mathocalypse",
-    "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-    "FreeCAD 26.3 released, moving to three releases a year",
-    "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-    "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-    "The Proof in the Code",
-    "Anonymous Lean proof of resolution of singularities",
-    "\"ARR\" Stands for \"Fraud\"",
-    "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-    "Claude now burns your own tokens preparing bug reports for Anthropic"
+    "Algorithmic Wage Experiments Destabilize Nursing",
+    "Service Degradation on Microsoft 365",
+    "If Lisp and C made a super-baby",
+    "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
+    "Ask HN: How do you deal with AI anxiety?",
+    "An O(N) implicit representation for the Koch Snowflake",
+    "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+    "Bash/POSIX-compatible shell implemented in Rust",
+    "GPUI Kit 1.0",
+    "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max"
   ],
   "topics": [
     {
