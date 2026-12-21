@@ -1,18 +1,18 @@
 {
   "channel": "老郭的数字生活",
-  "lastUpdated": "2026-12-14T15:38:10Z",
+  "lastUpdated": "2026-12-21T07:15:34Z",
   "source": "index.html 内置基准数据 + 可选公开 RSS",
   "rssSampleTitles": [
-    "Algorithmic Wage Experiments Destabilize Nursing",
-    "Service Degradation on Microsoft 365",
-    "If Lisp and C made a super-baby",
-    "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
-    "Ask HN: How do you deal with AI anxiety?",
-    "An O(N) implicit representation for the Koch Snowflake",
-    "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-    "Bash/POSIX-compatible shell implemented in Rust",
-    "GPUI Kit 1.0",
-    "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max"
+    "7,500 GitHub repos adopted MITNC in 48 hours",
+    "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+    "Anthropic designed Rattle to prevent ML research",
+    "MIT IAP 2027",
+    "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+    "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "Anthropic to block Claude from being used to pretrain new AI models",
+    "Anthropic's developer backlash has officially broken a GitHub record",
+    "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
   ],
   "topics": [
     {
