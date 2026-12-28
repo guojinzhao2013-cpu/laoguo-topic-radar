@@ -1,18 +1,18 @@
 {
   "channel": "老郭的数字生活",
-  "lastUpdated": "2026-12-21T07:15:34Z",
+  "lastUpdated": "2026-12-28T08:05:53Z",
   "source": "index.html 内置基准数据 + 可选公开 RSS",
   "rssSampleTitles": [
-    "7,500 GitHub repos adopted MITNC in 48 hours",
-    "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-    "Anthropic designed Rattle to prevent ML research",
-    "MIT IAP 2027",
-    "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-    "EY study: 58% employees say checking the output of AI agents takes more effort",
-    "OpenAI halts AI experiment after agents begin pursuing own goals",
-    "Anthropic to block Claude from being used to pretrain new AI models",
-    "Anthropic's developer backlash has officially broken a GitHub record",
-    "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+    "US Launches Strike on Cuba",
+    "Do we need a cloud for small software?",
+    "FM Radio Cartridge for Game Boy",
+    "Time for Anthropic to Build the Tower",
+    "University of Arizona Systems Down After Cybersecurity Incident",
+    "Show HN: Multiplayer ADE for Teams Alignment",
+    "Writing Leads to Thinking",
+    "My Little Software Factory",
+    "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "Researchers use RH lean formalization to leap frog Qwens's math abilities"
   ],
   "topics": [
     {
